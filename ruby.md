@@ -1,4 +1,4 @@
-## Welcome to the wiki wiki wiki wiki!
+Some Ruby stuff
 
 ### Lambdas:
 ```ruby
