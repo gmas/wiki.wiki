@@ -7,10 +7,10 @@ greeter_l = lambda do |name|
 end
 ```
 
-####Stabby lambda:
+#####Stabby lambda:
 ```ruby
-lambda_fimc = ->(name) {
-    puts "Hello, #{name}"
+lambda_func = ->(name) {
+  puts "Hello, #{name}"
 }
 lambda_func
-``'
+```
