@@ -1,8 +1,3 @@
 ## Welcome to the wiki wiki wiki wiki!
 
-### Lambdas:
-```ruby
-greeter_l = lambda do |name|
-  puts "Hello, #{name}"
-end
-```
+####[Ruby](https://github.com/gmas/wiki/wiki/ruby)
