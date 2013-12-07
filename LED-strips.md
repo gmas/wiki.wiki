@@ -21,3 +21,13 @@
 * Connect the Yellow Clock wire to digital Pin 3 (you can change this later)
 * Connect the Green Data wire to digital Pin 2 (you can change this later)
 * Connect the Red +5V power wire to your 5V power supply.
+
+### Power
+* Each single RGB LED can draw up to 60mA from a 5V supply. That means **a full meter can use nearly 2 Amps**. That’s a peak rate, which assumes that all the LEDs are on at full brightness. If most of the LEDs are kept dim or off (as when animating patterns), the power usage can be 1/3 this or less.
+* If you try to power too many LEDs from just one end of the strip, they’ll start to “brown out” the further they are from the power supply.
+* When creating longer runs, power should be split and applied every meter. 
+* Strands can be powered from either end — “input” and “output” doesn’t apply to power, only the data signals from the microcontroller.
+* You can power the Arduino from the same regulated 5V supply as the LEDs — connect to the **5V** pin on the Arduino, not Vin, and don’t use the DC jack on the Arduino.
+
+1. connect ground to both the power supply and microcontroller.
+2. connect the 5V line from the power supply to the red wire on the LED strip.
