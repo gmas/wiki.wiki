@@ -14,3 +14,16 @@ lambda_func = ->(name) {
 }
 lambda_func
 ```
+
+###Splatting:
+#####Method definitions
+```ruby
+def say(what, *people)
+  people.each{|person| puts "#{person}: #{what}"}
+end
+ 
+say "Hello!", "Alice", "Bob", "Carl"
+# Alice: Hello!
+# Bob: Hello!
+# Carl: Hello!
+```
