@@ -15,6 +15,16 @@ lambda_func = ->(name) {
 lambda_func
 ```
 
+#### define block local variables
+```
+age = 20  
+3.times do |i;age|  
+  age = 40 # => 40
+  puts age 
+end
+puts age  # => 20
+```
+
 ###Splatting:
 #####Method definitions
 ```ruby
