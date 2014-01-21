@@ -1,5 +1,6 @@
 Some Ruby stuff
 
+## Procs :& Lambdas
 ### Lambdas:
 ```ruby
 greeter_l = lambda do |name|
@@ -15,7 +16,7 @@ lambda_func = ->(name) {
 lambda_func
 ```
 
-#### define block local variables
+##### block local variables in blocks
 vars after ; are called _reserved names_,  aren't true "block params"
 ```
 age = 20  
@@ -26,7 +27,7 @@ end
 puts age  # => 20
 ```
 
-###Splatting:
+##Splatting:  
 #####Method definitions
 ```ruby
 def say(what, *people)
