@@ -16,6 +16,7 @@ lambda_func
 ```
 
 #### define block local variables
+vars after ; are called _reserved names_,  aren't true "block params"
 ```
 age = 20  
 3.times do |i;age|  
