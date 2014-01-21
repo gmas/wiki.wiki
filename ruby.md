@@ -16,6 +16,7 @@ lambda_func = ->(name) {
 lambda_func
 ```
 
+### Code Blocks
 ##### block local variables in blocks
 vars after ; are called _reserved names_,  aren't true "block params"
 ```
@@ -27,6 +28,20 @@ end
 puts age  # => 20
 ```
 
+##### { } VS do...end
+```ruby
+puts [10,20,30].map {|n| n * 10} 
+# 100
+# 200
+# 300
+```
+
+```ruby
+puts [10,20,30].map do |n| n * 10 end
+#<Enumerator:0x007f1f84605180>
+```
+
+  
 ##Splatting:  
 #####Method definitions
 ```ruby
