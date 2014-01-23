@@ -54,3 +54,24 @@ say "Hello!", "Alice", "Bob", "Carl"
 # Bob: Hello!
 # Carl: Hello!
 ```
+
+##Keyword arguments
+#####
+```ruby
+def foo(str, x: "x", y: "y")                                                                                           
+  [str,x,y]
+end  
+
+foo("str")
+=> ["str", "x", "y"]
+foo("str", y: "YY")
+=> ["str", "x", "YY"]
+```
+
+**in 2.0** (Will work in 2.1)
+```ruby
+def foo(str, x: "x", y)
+SyntaxError: unexpected tIDENTIFIER
+def foo(str, x: "x", y)
+                      ^
+```
