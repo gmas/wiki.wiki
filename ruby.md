@@ -19,7 +19,7 @@ lambda_func
 ### Code Blocks
 ##### block local variables in blocks
 vars after ; are called _reserved names_,  aren't true "block params"
-```
+```ruby
 age = 20  
 3.times do |i;age|  
   age = 40 # => 40
