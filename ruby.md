@@ -68,7 +68,7 @@ foo("str", y: "YY")
 => ["str", "x", "YY"]
 ```
 
-**in 2.0** (Will work in 2.1)
+**in 2.0: can't end with positional argument after keyword argument** (Will work in 2.1 ?)
 ```ruby
 def foo(str, x: "x", y)
 SyntaxError: unexpected tIDENTIFIER
