@@ -16,7 +16,7 @@ end
 
 ### Shared examples
 ```ruby
-shared+examples_for 'a user' do
+shared_examples_for 'a user' do
   it { should respond_to(:name) }
   it { should respond_to(:authenticated?) }
 end
