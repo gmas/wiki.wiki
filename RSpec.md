@@ -13,3 +13,21 @@ config.before(:suite) do
   load "#{Rails.root}/db/seeds.rb"
 end
 ```
+
+### Shared examples
+```ruby
+shared+examples_for 'a user' do
+  it { should respond_to(:name) }
+  it { should respond_to(:authenticated?) }
+end
+
+describe GuestUser do
+  subject { GuestUser.new() }
+  it_should_behave_like 'a user'
+end
+
+describe User do
+  subject { User.new }
+  it_should_behave_like 'a user'
+end
+```
