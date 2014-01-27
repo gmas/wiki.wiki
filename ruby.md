@@ -75,3 +75,9 @@ SyntaxError: unexpected tIDENTIFIER
 def foo(str, x: "x", y)
                       ^
 ```
+
+## tap
+ allows to do something with an object inside of a block, and always have that block return the object itself  
+```ruby
+foo = Foo.new.tap { |the_obj| obj.param = "param" }
+```
