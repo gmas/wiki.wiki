@@ -76,6 +76,16 @@ def foo(str, x: "x", y)
                       ^
 ```
 
+Require keyword argument without default value (needed in 2.0)
+```ruby
+def bar(str: str, x: x)
+  puts str, x
+end
+bar(x: 10)
+=> NameError: undefined local variable or method `str' for main:Object
+```
+
+
 ## tap
  allows to do something with an object inside of a block, and always have that block return the object itself  
 ```ruby
