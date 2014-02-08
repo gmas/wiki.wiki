@@ -7,3 +7,11 @@ define in deploy.rb:
 pass in at runtime:  
 `cap -s branch="<branchname>" <stage> deploy` 
 
+** Use values from dotenv:**
+```ruby
+require 'dotenv'
+Dotenv.load
+```
+in config/deplopy/{RAILS_ENV}.rb:  
+`role :web, "#{ENV['WEB_HOST']}"`   
+
