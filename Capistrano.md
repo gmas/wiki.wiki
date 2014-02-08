@@ -6,7 +6,7 @@
 #config/deploy.rb:  
 set :branch, fetch(:branch, "master")  
 ```
-pass in at runtime:  
+pass in -S to set variables before loading recipes:  
 `$ cap -S branch="<branchname>" <stage> deploy` 
 
 **Use values from dotenv:**  
