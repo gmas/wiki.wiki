@@ -7,7 +7,7 @@
 set :branch, fetch(:branch, "master")  
 ```
 pass in at runtime:  
-`$ cap -s branch="<branchname>" <stage> deploy` 
+`$ cap -S branch="<branchname>" <stage> deploy` 
 
 **Use values from dotenv:**  
 ```ruby
