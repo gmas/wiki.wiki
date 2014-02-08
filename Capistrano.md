@@ -7,7 +7,7 @@ define in deploy.rb:
 pass in at runtime:  
 `cap -s branch="<branchname>" <stage> deploy` 
 
-** Use values from dotenv:**  
+**Use values from dotenv:**  
 ```ruby
 require 'dotenv'
 Dotenv.load
