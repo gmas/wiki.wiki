@@ -91,3 +91,13 @@ bar(x: 10)
 ```ruby
 foo = Foo.new.tap { |the_obj| obj.param = "param" }
 ```
+
+## multiline comments
+```ruby
+=begin
+  ... comments go here ...  
+  ... comments go here ...  
+  ... comments go here ...  
+=end
+```
+
