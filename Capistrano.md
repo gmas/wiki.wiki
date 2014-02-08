@@ -29,4 +29,8 @@ Dotenv.load(
 #config/deplopy/{RAILS_ENV}.rb:  
 role :web, ENV['WEB_HOST']  
 ```
-
+Usage:  
+```
+# (-S sets var before loading recipes)
+be cap -S app_env=<development|test|production> <development|test|production> deploy  
+```
