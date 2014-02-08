@@ -13,5 +13,5 @@ require 'dotenv'
 Dotenv.load
 ```
 in config/deplopy/{RAILS_ENV}.rb:  
-`role :web, "#{ENV['WEB_HOST']}"`   
+`role :web, ENV['WEB_HOST']`   
 
