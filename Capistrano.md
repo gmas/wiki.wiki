@@ -1,7 +1,7 @@
 **Run commands on servers:**  
 `cap <stage> ROLES=app invoke COMMAND="ls -al /"`
 
-**Pass in ENV params**  
+**Pass in params**  
 ```ruby
 #config/deploy.rb:  
 set :branch, fetch(:branch, "master")  
