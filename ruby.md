@@ -101,3 +101,9 @@ foo = Foo.new.tap { |the_obj| obj.param = "param" }
 =end
 ```
 
+## Hashes
+```ruby
+#rename hash:
+h[:foo] = h.delete(:bar)
+```
+
