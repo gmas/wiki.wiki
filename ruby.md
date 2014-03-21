@@ -43,7 +43,7 @@ puts [10,20,30].map do |n| n * 10 end
 
   
 ##Splatting:  
-#####Method definitions
+##### Splat vars into collection
 ```ruby
 def say(what, *people)
   people.each{|person| puts "#{person}: #{what}"}
@@ -54,13 +54,17 @@ say "Hello!", "Alice", "Bob", "Carl"
 # Bob: Hello!
 # Carl: Hello!
 ```
-### Splat collection into vars
+##### Splat collection into vars
 ```ruby
 arr = ["A", "B", "C"]
 def meth(e1, e2, e3)
-  puts "#{e1.inspect} \t #{e2.inspect} \t e3.inspect}"                                                                   
+  puts "e1: #{e1.inspect} \n e2: #{e2.inspect} \n e3: #{e3.inspect}"                                                                 
 end
-
+meth *arr
+# e1: "A"
+# e2: "B"
+# e3: "C"
+```
 
 ##Keyword arguments
 #####
