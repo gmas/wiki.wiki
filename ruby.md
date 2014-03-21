@@ -54,6 +54,13 @@ say "Hello!", "Alice", "Bob", "Carl"
 # Bob: Hello!
 # Carl: Hello!
 ```
+### Splat collection into vars
+```ruby
+arr = ["A", "B", "C"]
+def meth(e1, e2, e3)
+  puts "#{e1.inspect} \t #{e2.inspect} \t e3.inspect}"                                                                   
+end
+
 
 ##Keyword arguments
 #####
