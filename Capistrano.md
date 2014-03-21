@@ -1,15 +1,19 @@
-**Run commands on servers:**  
-`cap <stage> ROLES=app invoke COMMAND="ls -al /"`
+#### _Run commands on servers:_  
+```bash
+$ cap <stage> ROLES=app invoke COMMAND="ls -al /"`
+```
 
-**Pass in params**  
+#### _Pass in params_  
 ```ruby
 #config/deploy.rb:  
 set :branch, fetch(:branch, "master")  
 ```
 pass in -S to set variables before loading recipes:  
-`$ cap -S branch="<branchname>" <stage> deploy` 
+```bash
+$ cap -S branch="<branchname>" <stage> deploy
+```
 
-**Use values from dotenv:**  
+#### _Use values from dotenv:_  
 ```ruby
 #config/deploy.rb:  
 require 'dotenv'
@@ -34,5 +38,5 @@ role :web, ENV['WEB_HOST']
 Usage:  
 ```bash
 #-S sets var before loading recipes
-be cap -S app_env=<development|test|production> <development|test|production> deploy  
+$ be cap -S app_env=<development|test|production> <development|test|production> deploy  
 ```
