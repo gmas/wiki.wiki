@@ -1,6 +1,8 @@
 * an owner is the component that sets the props of other components
 * if a component X is created in component Y's render() method, it is said that X is owned by Y
 * a component cannot mutate its props — they are always consistent with what its owner sets them to
+* data flows from owner to owned component through props 
+* This is effectively one-way data binding: owners bind their owned component's props to some value the owner has computed based on its props or state. Since this process happens recursively, data changes are automatically reflected everywhere they are used.
 
 ###Children
 ```
@@ -10,5 +12,3 @@
 
 * When for example removing the second node from a list of children, React will reconcile the DOM by changing the text content of the first child and destroying the last child. React reconciles according to the order of the children.
 
-* data flows from owner to owned component through props 
-* This is effectively one-way data binding: owners bind their owned component's props to some value the owner has computed based on its props or state. Since this process happens recursively, data changes are automatically reflected everywhere they are used.
