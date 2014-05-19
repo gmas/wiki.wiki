@@ -12,3 +12,5 @@
 
 * When for example removing the second node from a list of children, React will reconcile the DOM by changing the text content of the first child and destroying the last child. React reconciles according to the order of the children.
 
+### DOM
+* To interact with the browser, you'll need a reference to a DOM node. Every mounted React component has a getDOMNode() function which you can call to get a reference to it.
