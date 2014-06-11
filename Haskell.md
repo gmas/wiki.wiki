@@ -1,2 +1,4 @@
 * \`backticks\` make a function name into an infix operator:
   19 `mod` 3 instead of mod 19 3 
+
+* read "1" :: Int
