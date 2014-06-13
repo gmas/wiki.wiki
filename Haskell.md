@@ -5,3 +5,6 @@
 
 * GHCI function def with type signature  
  `let fnName :: [Char] => [Char] ; fnName st =`
+
+* Functions that have type variables are called polymorphic functions  
+`head :: [a] -> a`
