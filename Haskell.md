@@ -2,3 +2,6 @@
   19 `mod` 3 instead of mod 19 3 
 
 * read "1" :: Int
+
+* GHCI function def with type signature  
+ `let fnName :: [Char] => [Char] ; fnName st =`
