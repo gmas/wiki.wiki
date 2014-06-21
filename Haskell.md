@@ -35,4 +35,12 @@
   | bmi <= 25.0 = "Normal"  
   | bmi <= 30.0 = "Overweight"  
   | otherwise = "Whale"
-```  
+  ```  
+  Define function in infix format:
+  ```
+  myCompare :: (Ord a) => a -> a -> Ordering  
+  a `myCompare` b  
+    | a > b     = GT  
+    | a == b    = EQ  
+    | otherwise = LT  
+  ```  
