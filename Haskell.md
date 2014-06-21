@@ -13,7 +13,21 @@
 `*Main> :t (==)`  
 `(==) :: Eq a => a -> a -> Bool`
 
-* Guards
+* Pattern matching
+  ```
+  lucky :: (Integral a) => a -> String  
+  lucky 7 = "LUCKY NUMBER SEVEN!"  
+  lucky x = "Sorry, you're out of luck, pal!"  
+  ```  
+  ```
+  tell :: (Show a) => [a] -> String  
+  tell [] = "The list is empty"  
+  tell (x:[]) = "The list has one element: " ++ show x  
+  tell (x:y:[]) = "The list has two elements: " ++ show x ++ " and " ++ show y  
+  tell (x:y:_) = "This list is long. The first two elements are: " ++ show x ++ " and " ++ show y  
+  ```  
+
+* Guards  
   ```
   bmiTell :: (RealFloat a) => a -> String  
   bmiTell bmi  
@@ -21,4 +35,4 @@
   | bmi <= 25.0 = "Normal"  
   | bmi <= 30.0 = "Overweight"  
   | otherwise = "Whale"
-```
+```  
