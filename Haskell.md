@@ -1,3 +1,9 @@
+* learning track: 
+  * http://learnyouahaskell.com/recursion
+  * http://www.seas.upenn.edu/~cis194/lectures/02-ADTs.html
+  * http://acm3.wustl.edu/functional/hs-breads.php
+  * http://lambda-the-ultimate.org/node/3642
+
 * \`backticks\` make a function name into an infix operator:
   19 `mod` 3 instead of mod 19 3 
 
