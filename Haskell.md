@@ -63,3 +63,4 @@
     where bmi weight height = weight / height ^ 2  
   ```  
 
+* a type is a collection of values
