@@ -20,3 +20,5 @@ graph_03.gif
 
 * The way the power capability is measured is in C's. A C is the Amp-hour capacity divided by 1 hour. So the C of a 2Ah battery is 2A. The amount of current a battery 'likes' to have drawn from it is measured in C. The higher the C the more current you can draw from the battery without exhausting it prematurely. Lead acid batteries can have very high C values (10C or higher) , and lithium coin cells have very low ones (0.01C)
 
+* Using a multimeter:
+  * digital 830: for reading Voltage: ALWAYS USE RIGHT PLUG(max  600V). DON'T USE THE 10A plug unless you want sparks..
