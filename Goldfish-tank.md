@@ -23,4 +23,8 @@
   * replace 30% water every other week or as needed
   * change filter every water change. run new filter in parallel with old for 3 days
 
-* Fee
+* Feeding
+  * Once a day. What fish consume in < 5min
+  * Use pellets that are rich in protein and sink to the bottom
+  * Fasting one day a week
+  
