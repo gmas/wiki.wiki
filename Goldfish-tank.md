@@ -6,3 +6,17 @@
   *  In a bare bottom tank plants that do not require substrate, such as **anubias** and **java fern**, can be tied to rocks or driftwood with clear fishing line or cotton thread (note: please make sure your driftwood does not have any hollow spots).
   *  Other plants, such as **water sprite**, **wisteria**, **pennywort**, or **anacharis**, can be floated at the top of the tank, which creates a nice covering for the fish. 
   * Plants that do best planted in substrate, such as amazon swords and crypts, can be planted in glass or terra cotta containers with the substrate of your choice. 
+
+* Setup
+  1. set tank on stand/table
+  1. install filter with old + new cartridges
+  1. pour rock substrate
+  1. anchor plants to substrate
+  1. add water + partially cycled water from old tank
+  1. add water primer
+  1. let run(cycle) for 3-4 days
+  1. add fish
+
+* Maintenance
+  * replace 30% water every other week or as needed
+  * change filter every water change. run new filter in parallel with old for 3 days
