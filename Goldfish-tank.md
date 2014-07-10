@@ -10,13 +10,17 @@
 * Setup
   1. set tank on stand/table
   1. install filter with old + new cartridges
-  1. pour rock substrate
-  1. anchor plants to substrate
-  1. add water + partially cycled water from old tank
+  1. pour rock substrate 
+  1. add decorations
+  1. anchor plants to decorations/substrate
+  1. put pan on bottom(to reduce splash) then add fresh water + partially cycled water from old tank
   1. add water primer
+  1. add lights
   1. let run(cycle) for 3-4 days
   1. add fish
 
 * Maintenance
   * replace 30% water every other week or as needed
   * change filter every water change. run new filter in parallel with old for 3 days
+
+* Fee
