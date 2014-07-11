@@ -10,3 +10,5 @@
 
 * Linux:
   * Use linux-lts kernel package
+  * https://wiki.archlinux.org/index.php/Router
+  * IPv6
