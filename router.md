@@ -5,3 +5,4 @@
 
 * Performance
   * http://www.homenetworkenabled.com/content.php?177-Your-gigabit-network-what-kind-of-speed-should-you-really-expect
+  * http://www.smallnetbuilder.com/nas/nas-howto/31677-build-a-compact-low-power-atom-server
