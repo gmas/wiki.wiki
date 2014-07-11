@@ -9,6 +9,7 @@
   * http://www.smallnetbuilder.com/nas/nas-howto/31677-build-a-compact-low-power-atom-server
 
 * Linux:
+  * Use ansible to configure
   * Use linux-lts kernel package
   * https://wiki.archlinux.org/index.php/Router
   * IPv6
