@@ -2,3 +2,6 @@
   * A PCIe nl80211 compatible wireless device (e.g. ath9k):
   * List of compat cards [http://wiki.ipfire.org/en/hardware/networking](http://wiki.ipfire.org/en/hardware/networking)
   * TP-Link TL-WN881ND (rev 01)	 168c:002e, ath9k, 300 Mbps Wireless N PCI-E Adapter, in lspci identified as Atheros AR9287. Used as Access Point. hostapd HT Caps string used : [HT20][HT40+][HT40-][SHORT-GI-40][TX-STBC][RX-STBC1][DSSS_CCK-40]
+
+* Performance
+  * http://www.homenetworkenabled.com/content.php?177-Your-gigabit-network-what-kind-of-speed-should-you-really-expect
