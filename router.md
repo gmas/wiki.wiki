@@ -11,5 +11,6 @@
 * Linux:
   * Use ansible to configure
   * Use linux-lts kernel package
-  * https://wiki.archlinux.org/index.php/Router
+  * gateway setup: https://wiki.archlinux.org/index.php/Router
+  * traffic shaper: https://wiki.archlinux.org/index.php/Router#Traffic_shaping
   * IPv6
