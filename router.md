@@ -12,5 +12,7 @@
   * Use ansible to configure
   * Use linux-lts kernel package
   * gateway setup: https://wiki.archlinux.org/index.php/Router
+  * Firewall: UFW
   * traffic shaper: https://wiki.archlinux.org/index.php/Router#Traffic_shaping
   * IPv6
+  * PeerGuardian for DLs: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
