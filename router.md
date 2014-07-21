@@ -23,10 +23,11 @@
       /etc/default/grub:
       GRUB_CMDLINE_LINUX="video=LVDS-1:d"
       ```
+
     1. regenerate grub config  
-      ```bash
-      grub-mkconfig -o /boot/grub/grub.cfg
-      ```
+       ```bash
+       grub-mkconfig -o /boot/grub/grub.cfg
+       ```
 
   * Autoload ethernet modules  
     ```bash
@@ -34,7 +35,8 @@
     broadcom
     tg3
     ```
-  * Configure Ethernet
+
+  * Configure Ethernet: 
     ```bash
     cp /etc/netctl/examples/wireless-wpa /etc/netctl/_profile_
     netctl start _profile_
@@ -47,6 +49,7 @@
   sudo pacman -S python2
   sudo ln -s /usr/bin/python2 /usr/bin/python
   ```
+
   * Run Ansible playbooks:
   ```bash
   ansible-playbook -i router -K -u gmas router.yml
