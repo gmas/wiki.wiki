@@ -16,11 +16,12 @@
   * traffic shaper: https://wiki.archlinux.org/index.php/Router#Traffic_shaping
   * IPv6
   * PeerGuardian for DLs: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
+
 * Kernel/modules config:  
   * Video config:  
     1. configure Grub with kernel command line option  
       ```bash
-      /etc/default/grub:
+      #/etc/default/grub:
       GRUB_CMDLINE_LINUX="video=LVDS-1:d"
       ```
 
