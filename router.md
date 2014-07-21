@@ -19,7 +19,7 @@
   * PeerGuardian for DLs: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
 
 * Kernel/modules config:  
-  * Video config:  
+  * HDMI Video config:  
     1. configure Grub with kernel command line option  
       ```bash
       #/etc/default/grub:
