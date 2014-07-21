@@ -19,7 +19,7 @@
 * Kernel/modules config:
   * Video config: 
     * configure Grub with kernel command line option: 
-      ```
+      ```bash
       /etc/default/grub:
       GRUB_CMDLINE_LINUX="video=LVDS-1:d"
       ```
@@ -32,13 +32,13 @@
     broadcom
     tg3
     ```  
-  * Ansible setup:
+  * Ansible
     * install python2 and symlink:
     ```bash
     sudo pacman -S python2
     sudo ln -s /usr/bin/python2 /usr/bin/python
     ```
-    * Run Ansible:
+    * Run Ansible playbooks:
     ```bash
     ansible-playbook -i router -K -u gmas router.yml
     ```
