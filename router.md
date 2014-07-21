@@ -16,36 +16,38 @@
   * traffic shaper: https://wiki.archlinux.org/index.php/Router#Traffic_shaping
   * IPv6
   * PeerGuardian for DLs: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
-* Kernel/modules config:
-  * Video config:
-    * configure Grub with kernel command line option:
+* Kernel/modules config:  
+  * Video config:  
+    1. configure Grub with kernel command line option  
       ```bash
       /etc/default/grub:
       GRUB_CMDLINE_LINUX="video=LVDS-1:d"
       ```
-    * regenerate grub config:
-      `grub-mkconfig -o /boot/grub/grub.cfg`
+    1. regenerate grub config  
+      ```bash
+      grub-mkconfig -o /boot/grub/grub.cfg
+      ```
 
-  * Autoload ethernet modules:
+  * Autoload ethernet modules  
     ```bash
     #/etc/modules-load.d/tg3.conf:
     broadcom
     tg3
     ```
-  * Configure Ethernet:
+  * Configure Ethernet
     ```bash
     cp /etc/netctl/examples/wireless-wpa /etc/netctl/_profile_
     netctl start _profile_
     netctl enable _profile_
-    ```
+    ```  
 
-  * Ansible
-    * install python2 and symlink:
-    ```bash
-    sudo pacman -S python2
-    sudo ln -s /usr/bin/python2 /usr/bin/python
-    ```
-    * Run Ansible playbooks:
-    ```bash
-    ansible-playbook -i router -K -u gmas router.yml
-    ```
+* Ansible
+  * install python2 and symlink:
+  ```bash
+  sudo pacman -S python2
+  sudo ln -s /usr/bin/python2 /usr/bin/python
+  ```
+  * Run Ansible playbooks:
+  ```bash
+  ansible-playbook -i router -K -u gmas router.yml
+  ```
