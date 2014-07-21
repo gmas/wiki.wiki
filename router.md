@@ -12,6 +12,7 @@
   * Use ansible to configure
   * Use linux-lts kernel package
   * gateway setup: https://wiki.archlinux.org/index.php/Router
+  * bind eth0(LAN) and wlan1 as local
   * Firewall: [Shorewall](https://wiki.archlinux.org/index.php/Shorewall)
   * traffic shaper: https://wiki.archlinux.org/index.php/Router#Traffic_shaping
   * IPv6
