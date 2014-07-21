@@ -40,7 +40,7 @@
 
   * Configure Ethernet: 
     ```bash
-    cp /etc/netctl/examples/wireless-wpa /etc/netctl/_profile_
+    cp /etc/netctl/examples/ethernet-dhcp /etc/netctl/_profile_
     netctl start _profile_
     netctl enable _profile_
     ```  
