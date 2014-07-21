@@ -16,6 +16,20 @@
   * traffic shaper: https://wiki.archlinux.org/index.php/Router#Traffic_shaping
   * IPv6
   * PeerGuardian for DLs: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
-* Kernel config:
-  * Add the following kernel command line option: `video=LVDS-1:d`
-  * 
+* Kernel/modules config:
+  * Video config: 
+    * configure Grub with kernel command line option: 
+      ```
+      /etc/default/grub:
+      GRUB_CMDLINE_LINUX="video=LVDS-1:d"
+      ```
+    * regenerate grub config:
+      `grub-mkconfig -o /boot/grub/grub.cfg`
+
+  * Autoload ethernet modules:  
+    ```
+    #/etc/modules-load.d/tg3.conf:  
+    broadcom  
+    tg3  
+    ```  
+  *
