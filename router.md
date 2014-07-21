@@ -27,9 +27,18 @@
       `grub-mkconfig -o /boot/grub/grub.cfg`
 
   * Autoload ethernet modules:  
-    ```
-    #/etc/modules-load.d/tg3.conf:  
-    broadcom  
-    tg3  
+    ```bash
+    #/etc/modules-load.d/tg3.conf:
+    broadcom
+    tg3
     ```  
-  *
+  * Ansible setup:
+    * install python2 and symlink:
+    ```bash
+    sudo pacman -S python2
+    sudo ln -s /usr/bin/python2 /usr/bin/python
+    ```
+    * Run Ansible:
+    ```bash
+    ansible-playbook -i router -K -u gmas router.yml
+    ```
