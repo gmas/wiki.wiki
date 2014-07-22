@@ -4,3 +4,6 @@
   1. "Writing Web Apps in GO"
   1. "Go concurrency patterns"
   1. "Advanced GO concurrency patterns"
+
+## Gobot: 
+   * http://gobot.io/
