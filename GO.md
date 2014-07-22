@@ -1,0 +1,6 @@
+* talks:
+  1. "Go at Google"
+  1. "Concurrency is not parallelism"
+  1. "Writing Web Apps in GO"
+  1. "Go concurrency patterns"
+  1. "Advanced GO concurrency patterns"
