@@ -1,4 +1,5 @@
 * talks:
+  1. [A tour of GO](http://www.youtube.com/watch?v=ytEkHepK08c) 
   1. "Go at Google"
   1. "Concurrency is not parallelism"
   1. "Writing Web Apps in GO"
