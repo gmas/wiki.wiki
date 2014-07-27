@@ -9,14 +9,18 @@
   * http://www.smallnetbuilder.com/nas/nas-howto/31677-build-a-compact-low-power-atom-server
 
 * Linux:
-  * Use ansible to configure
+  * Use ansible to configure 
   * Use linux-lts kernel package
   * gateway setup: https://wiki.archlinux.org/index.php/Router
-  * bind eth0(LAN) and wlan1 as local
+  * bind eth0(LAN) and wlan1 as br0
   * Firewall: [Shorewall](https://wiki.archlinux.org/index.php/Shorewall)
+  * IPv6 router with DHCP
   * traffic shaper: https://wiki.archlinux.org/index.php/Router#Traffic_shaping
-  * IPv6
-  * PeerGuardian for DLs: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
+    * prioritize Skype 
+    * high priority for IM (gtalk, ym), Spotify, netflix
+    * HTTP guarantee 20% BW
+    * torrents up to 90% when available
+  * PeerGuardian for DL/nas box: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
 
 * Kernel/modules config:  
   * HDMI Video config:  
