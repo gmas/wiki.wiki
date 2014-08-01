@@ -21,6 +21,8 @@
     * HTTP guarantee 20% BW
     * torrents up to 90% when available
   * PeerGuardian for DL/nas box: https://wiki.archlinux.org/index.php/PeerGuardian_Linux
+  * ICMP rate limiting. 
+  * snort honeypot
 
 * Kernel/modules config:  
   * HDMI Video config:  
