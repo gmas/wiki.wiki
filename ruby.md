@@ -1,6 +1,8 @@
 Some Ruby stuff
 
-## Procs :& Lambdas
+## Procs :& Lambdas'
+* Lambdas check the number of arguments, while procs do not
+
 ### Lambdas:
 ```ruby
 greeter_l = lambda do |name|
