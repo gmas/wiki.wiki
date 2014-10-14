@@ -76,3 +76,7 @@
   ```  
 
 * a type is a collection of values
+
+* Currying
+
+* Composition
