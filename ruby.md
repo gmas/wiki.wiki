@@ -120,3 +120,9 @@ foo = Foo.new.tap { |the_obj| obj.param = "param" }
 h[:foo] = h.delete(:bar)
 ```
 
+## Memory allocation
+* Ruby Objects are always allocated on the heap (even local vars)
+* fixed size structure (RVALUE = 40 bytes)
+* freed via garbage_collect() and add_freelist()
+* ruby code is stored on the heap like any other object
+* allows code to be dynamically added and removed at runtime
