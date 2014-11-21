@@ -104,6 +104,11 @@ bar(x: 10)
 ```ruby
 foo = Foo.new.tap { |the_obj| obj.param = "param" }
 ```
+## dup and clone
+* both return shallow copies (e.g. for collections it only copies the container but reference same objects)
+* clone also preserves frozen state of receiver and clones the singleton class
+
+
 
 ## multiline comments
 ```ruby
