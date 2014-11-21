@@ -126,3 +126,8 @@ h[:foo] = h.delete(:bar)
 * freed via garbage_collect() and add_freelist()
 * ruby code is stored on the heap like any other object
 * allows code to be dynamically added and removed at runtime
+
+## Garbage collection
+* Old instances only get Garbage collected when new instance is created ?
+* Minor GC does not clear old_objects 
+* Define object_finalizer to create Proc in class method to avoid the Proc from keeping a reference to that object (the Proc is a clojure)
