@@ -7,6 +7,7 @@
 * a Data object will usually only play one Role at a time in a Context
 * there should only be one Context per use case (not user story)
 * it is acceptable to inject multiple Roles into an object within a given Context
+
 ## Data
 * should be slim and capture only domain properties, without operations unique to a particular scenario (Lean Architecture)
 * should only consist of persistence-level methods, never _how_ the persisted data is used
