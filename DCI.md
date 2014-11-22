@@ -9,5 +9,8 @@
 * it is acceptable to inject multiple Roles into an object within a given Context
 
 ## Data
-* should be slim and capture only domain properties, without operations unique to a particular scenario (Lean Architecture)
+* Data object interfaces should be slim and capture only domain properties, without operations unique to a particular scenario (Lean Architecture)
 * should only consist of persistence-level methods, never _how_ the persisted data is used
+
+## with Rails
+* trigger Contexts within the Controller
