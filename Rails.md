@@ -9,9 +9,9 @@ rake db:migrate:down VERSION=20090408054532
 #redo
 rake db:migrate:redo VERSION=20090408054532
 ```
-OR
+OR from the Rails console
 ```
-rails console
+bundle exec rails console
 require "db/migrate/20090408054532_add_foos.rb"
 AddFoos.new.migrate(:up)
 ```
