@@ -1,4 +1,7 @@
-* learning track: 
+### Notes
+* Haskell is a lazy functional language, so what looks like a data structure is really a bunch of functions that provide data on demand.
+
+### learning track: 
   * http://www.seas.upenn.edu/~cis194/lectures/02-ADTs.html
   * http://learnyouahaskell.com/recursion
   * http://learnyouahaskell.com/higher-order-functions
