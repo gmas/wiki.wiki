@@ -1,5 +1,7 @@
 ### Notes
 * Haskell is a lazy functional language, so what looks like a data structure is really a bunch of functions that provide data on demand.
+* Rule number one of dealing with lists is: try not to access their elements in a loop (or, using the functional equivalent of a loop — recursively). Operate on lists holistically. For instance, one of the most common operations on lists is to apply a function to every element. That means we want our Chan to be a functor.
+* A functor is a polymorphic data type that supports operating on its contents with a function. In the case of Chan that’s easy, since a list itself is a functor
 
 ### learning track: 
   * http://www.seas.upenn.edu/~cis194/lectures/02-ADTs.html
