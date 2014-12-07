@@ -11,3 +11,11 @@ do
   echo $VAR
 done
 ```
+
+### loop over jpgs in dir
+```bash
+for VAR in *.jpg
+do
+  echo $VAR
+done
+```
