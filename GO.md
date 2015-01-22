@@ -6,5 +6,8 @@
   1. "Go concurrency patterns"
   1. "Advanced GO concurrency patterns"
 
+* screencasts
+  1. https://gophercasts.io/
+
 ## Gobot: 
    * http://gobot.io/
