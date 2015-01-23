@@ -16,3 +16,8 @@ pg_dump -t 'table_name' db_name --schema-only
 pg_restore file.dump > file.sql
 ```
 
+### show Enum type values
+```
+SELECT enum_range(NULL::myenum)
+```
+
