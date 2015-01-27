@@ -1,7 +1,8 @@
 * talks:
   1. [A tour of GO](http://www.youtube.com/watch?v=ytEkHepK08c) 
   1. [GopherCon 2014 Closing Day Keynote by Andrew Gerrand](https://www.youtube.com/watch?v=dKGmK_Z1Zl0)
-  1. "Go at Google"
+  1. http://www.infoq.com/interviews/pike-google-go
+  1. "Go at Google" 
   1. "Concurrency is not parallelism"
   1. "Writing Web Apps in GO"
   1. "Go concurrency patterns"
