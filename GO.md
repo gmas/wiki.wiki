@@ -13,5 +13,8 @@
   1. https://gophercasts.io/
   1. https://www.kajabinext.com/courses/1-essential-go/news
 
+* memory & pointers
+  1. http://www.goinggo.net/2013/07/understanding-pointers-and-memory.html
+
 ## Gobot: 
    * http://gobot.io/
