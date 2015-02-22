@@ -48,3 +48,21 @@ grep * 2>&1
 ```shell
 rm -f $(find / -name core) &> /dev/null 
 ```
+
+
+##### Set default file permissions/ownership
+```shell
+#set group for directory
+chgrp <group> <directory>
+
+#Set setUID bit on directory
+#This will ensure that files created in the directory are owned by the group
+chmod g+rwxs <directory>
+
+#get ACL 
+getfacl /<directory>
+
+#set default permissions ACL
+setfacl -d -m g::rwx /<directory>  //set group to rwx default 
+```
+
