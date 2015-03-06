@@ -14,7 +14,7 @@ scope :not_orphaned,
 #### check if attribute has changed when saving
 ```ruby
 after_update do 
-  touch :password_updated_at if self.changes.include? :encrypted_password
+  touch :password_updated_at if changes.include? :encrypted_password
 end
 ```
 
