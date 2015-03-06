@@ -10,3 +10,12 @@ scope :not_banned, ...
 scope :not_orphaned,
    joins(:user).merge(User.not_banned).includes(:user)
 ```
+
+#### check if attribute has changed when saving
+```ruby
+after_update do 
+  touch :password_updated_at if self.changes.include? :encrypted_password
+end
+```
+
+```
