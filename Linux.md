@@ -1,33 +1,33 @@
-##### get PID of process
+* get PID of process
 ```bash
 pgrep -x ruby
 ```
 
-##### get exit code of last command
+* get exit code of last command
 ```shell
 echo $?
 ```
 
-##### get number of threads per process
+* get number of threads per process
 ```bash
 ps -L -p$(pgrep -x ruby)
 ```
 
-##### mount USB with write rights
+* mount USB with write rights
 ```bash
 mount -o gid=users,fmask=113,dmask=002 /dev/sda1 /mnt/usbstick
 ```
 
-##### ARCH: ignore kernel package when upgrading:
+* ARCH: ignore kernel package when upgrading:
 ```bash
 #/etc/pacman.conf
 IgnorePkg   = linux
 ```
 
-##### Output redirection
+##### Redirection to file
 * stdout 2 file
 ```shell
-#This will cause the ouput of a program to be written to a file.
+#This will cause the output of a program to be written to a file.
 ls -l > ls-l.txt
 ```
 
