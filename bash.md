@@ -19,3 +19,15 @@ do
   echo $VAR
 done
 ```
+
+### read results of command into list
+```shell
+IFS=$'\n'
+OLD_IMGS=( $(docker images | grep -v latest | grep 'days\|week\|month\|year' | awk '{print $3}') )
+unset IFS
+echo "found ${#OLD_IMGS[@]} images older than 1 day"
+
+for IMG in "${OLD_IMGS[@]}" ; do
+  echo "founf image: $IMG"
+done
+```
