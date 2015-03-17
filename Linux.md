@@ -3,6 +3,11 @@
 pgrep -x ruby
 ```
 
+##### get exit code of last command
+```shell
+echo $?
+```
+
 ##### get number of threads per process
 ```bash
 ps -L -p$(pgrep -x ruby)
