@@ -67,3 +67,9 @@ getfacl /<directory>
 setfacl -d -m g::rwx /<directory>  //set group to rwx default 
 ```
 
+##### Decompress/compress on the fly
+```shell
+# unzip -p outputs uncompressed data to pipe(stdout)
+# gzip -c outputs compressed data to stdout
+unzip -p original.sql.zip | head -n 20 | gzip -c  > test.sql.gz
+```
