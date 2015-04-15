@@ -16,3 +16,9 @@ require "db/migrate/20090408054532_add_foos.rb"
 AddFoos.new.migrate(:up)
 ```
 
+### run individual feature spec
+```
+rake spec:features SPEC=spec/features/blahblah_spec.rb
+```
+
+
