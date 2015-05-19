@@ -76,6 +76,7 @@ unzip -p original.sql.zip | head -n 20 | gzip -c  > test.sql.gz
 
 ### Environment 
 * print environment
+    `printenv`
 
 * Run program in custom environment    
     ```shell
