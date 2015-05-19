@@ -1,4 +1,4 @@
-##### Processes
+#### Processes
 * get PID of process
 ```bash
 pgrep -x ruby
@@ -70,6 +70,19 @@ setfacl -d -m g::rwx /<directory>  //set group to rwx default
 ##### Decompress/compress on the fly
 ```shell
 # unzip -p outputs uncompressed data to pipe(stdout)
-# gzip -c outputs compressed data to stdout
+# gzip -c takes data from stdin and outputs compressed data to stdout
 unzip -p original.sql.zip | head -n 20 | gzip -c  > test.sql.gz
 ```
+
+### Environment 
+* print environment
+
+* Run program in custom environment    
+    ```shell
+    #start with empty env
+    env -i <CMD>
+    # or simply
+    env - <CMD>
+    #remove var from env
+    env -u <ENV_VAR> <CMD>
+    ```
