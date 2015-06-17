@@ -1,4 +1,4 @@
-### nokogiri 1.6.0 xml2 pointing at system libxml2  
+#### nokogiri 1.6.0 xml2 pointing at system libxml2  
 `bundle exec gem uninstall nokogiri`  
 
 ```bash
@@ -19,3 +19,8 @@ BUNDLE_BUILD__NOKOGIRI: --with-xml2-lib=/usr/lib --with-xml2-include=/usr/includ
 bundle install  
 ```
  
+
+#### update single gem
+```bash
+bundle update --source GEM_NAME
+```
