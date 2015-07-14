@@ -31,3 +31,8 @@ for IMG in "${OLD_IMGS[@]}" ; do
   echo "founf image: $IMG"
 done
 ```
+
+### xargs with named params
+```shell
+find . -maxdepth 1 -iname \*.jpg | xargs -I _FILE mv _FILE done/
+```
