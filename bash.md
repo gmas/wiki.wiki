@@ -38,6 +38,7 @@ find . -maxdepth 1 -iname \*.jpg | xargs -I _FILE mv _FILE done/
 ```
 
 ### extended globbing
+[Extended globbing on LJ](http://www.linuxjournal.com/content/bash-extended-globbing)
 ```shell
 # match bin or share
 ls -al /usr/local/(bin|share)
