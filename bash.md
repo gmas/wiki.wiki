@@ -45,6 +45,7 @@ ls -al /usr/local/(bin|share)
 ```
 
 ### brace expansion
+[Brace expansion on LJ](http://www.linuxjournal.com/content/bash-brace-expansion)
 ```shell
 mkdir -p roles/vpn/{files,tasks,handlers}
 ```
