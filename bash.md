@@ -49,3 +49,9 @@ ls -al /usr/local/(bin|share)
 ```shell
 mkdir -p roles/vpn/{files,tasks,handlers}
 ```
+```shell
+for i in {a..z}
+do
+  echo $i
+done
+```
