@@ -64,6 +64,19 @@ mv {.,}bashrc
 ### Edit previous command
 ```shell
 echo "work work work" > /tmp/work
-# ^work^play^:G 
-echo "play play play" > /tmp/play 
+^work^play^:G 
+# hit TAB
+echo "play play play" > /tmp/play
+```
+
+```shell
+ls -al ~/play
+# extract second argument (word)
+!!:1 
+# extract last argument
+!!:$
+# modify positional arguments
+echo "work work work" > /tmp/work
+!!:1:gs/work/play/
+#"play play play"
 ```
