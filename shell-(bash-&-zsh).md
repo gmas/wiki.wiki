@@ -55,3 +55,15 @@ do
   echo $i
 done
 ```
+
+```shell
+# expands to mv .bashrc bashrc
+mv {.,}bashrc 
+```
+
+### Edit previous command
+```shell
+echo "work work work" > /tmp/work
+# ^work^play^:G 
+echo "play play play" > /tmp/play 
+```
