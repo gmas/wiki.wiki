@@ -3,7 +3,7 @@
 % sudo pip install virtualenv
 
 % mkdir -p ~/.virtualenvs
-# create a virtualen
+# create a virtualenv
 % virtualenv ~/.virtualenvs/lxmltest
 
 # activate
