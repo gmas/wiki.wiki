@@ -80,3 +80,8 @@ echo "work work work" > /tmp/work
 !!:1:gs/work/play/
 #"play play play"
 ```
+
+### join pdfs
+```shell
+gs -dBATCH -dNOPAUSE -q -sDEVICE=pdfwrite -sOutputFile=merged.pdf file1.pdf file2.pdf
+```
