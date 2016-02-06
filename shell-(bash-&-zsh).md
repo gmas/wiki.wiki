@@ -85,3 +85,9 @@ echo "work work work" > /tmp/work
 ```shell
 gs -dBATCH -dNOPAUSE -q -sDEVICE=pdfwrite -sOutputFile=merged.pdf file1.pdf file2.pdf
 ```
+
+### replace text in multiple files
+```shell
+# -i.bak to save backup
+grep -R -l 'to_replace' ./dir_name/ | xargs sed -i 's/to_replace/replacement/g'
+```
