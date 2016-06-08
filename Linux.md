@@ -87,3 +87,19 @@ unzip -p original.sql.zip | head -n 20 | gzip -c  > test.sql.gz
     #remove var from env
     env -u <ENV_VAR> <CMD>
     ```
+
+### SSH tunneling
+```
+$ cat .ssh/config
+
+Host host-a
+  User your_username
+  Hostname 10.0.0.5
+
+Host host_b
+  User your_username
+  Hostname 192.168.0.1
+  Port 22
+  ProxyCommand ssh -q -W %h:%p host-a
+```
+`ssh host_b` will first connect to host-a in the background (through ProxyCommand) and start the SSH session to host-b
