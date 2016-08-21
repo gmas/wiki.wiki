@@ -26,5 +26,5 @@ graph_03.gif
 
 ## Motors
 * KV = RPM/V
-* ESCs (Electronic Speed Controller) are used with brushed motors to convert DC from the LiPO into AC
+* ESCs (Electronic Speed Controller) are used with brushed (outrunner)motors to convert DC from the LiPO into AC
 * lower KV means higher torque (can use a bigger propeller)
