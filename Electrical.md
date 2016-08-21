@@ -18,8 +18,13 @@ Voltage * Amps * hours = Wh
 * For example, in this image, a coin cell can drive a 3.9Kohm resistor and provide 230mAh (which is what its rated for) before dropping to 2V, but if its a 1Kohm resistor, it will only provide 125mAh (image from http://biz.maxell.com/en/product_primary/?pci=9&pn=pb0002)
 graph_03.gif
 
-* The way the power capability is measured is in C's. A C is the Amp-hour capacity divided by 1 hour. So the C of a 2Ah battery is 2A. The amount of current a battery 'likes' to have drawn from it is measured in C. The higher the C the more current you can draw from the battery without exhausting it prematurely. Lead acid batteries can have very high C values (10C or higher) , and lithium coin cells have very low ones (0.01C)
+* The way the power capability is measured is in C's. A C is the Amp-hour capacity divided by 1 hour. So the C of a 2Ah battery is 2A. The amount of current a battery 'likes' to have drawn from it is measured in C. **The higher the C the more current you can draw from the battery without exhausting it prematurely**. Lead acid batteries can have very high C values (10C or higher) , and lithium coin cells have very low ones (0.01C)
 
 * Using a multimeter:
   * digital 830: for reading Voltage: 
-    * RED WIRE: ALWAYS USE RIGHT PLUG(max  600V). DON'T USE THE 10A plug unless you want sparks..
+    * RED WIRE: ALWAYS USE RIGHT PLUG(max  600V). DON'T USE THE 10A plug unless you want sparks..  
+
+## Motors
+* KV = RPM/V
+* ESCs convert DC from the LiPO into AC
+* lower KV means higher torque (can use a bigger propeller)
