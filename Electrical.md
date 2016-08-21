@@ -28,3 +28,4 @@ graph_03.gif
 * KV = RPM/V
 * ESCs (Electronic Speed Controller) are used with brushed (outrunner)motors to convert DC from the LiPO into AC
 * lower KV means higher torque (can use a bigger propeller)
+* physical size is **diameterXlength** eg 35x30mm
