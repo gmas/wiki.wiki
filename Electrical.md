@@ -28,7 +28,7 @@ graph_03.gif
 * KV = RPM/V(olts)
 * lower KV means higher torque (can use a bigger propeller)
 * physical size is **diameter x length** eg 35x30mm
-* thrust is ~ 3 x max.power (with recommended propeller)
+* thrust(grams) is ~ 3 x max.power (with recommended propeller)
   
 ### ESCs (Electronic Speed Controller)  
  * used with brushed (inrunner or outrunner)motors to convert DC from the LiPO into AC
