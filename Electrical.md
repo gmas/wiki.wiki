@@ -34,4 +34,4 @@ graph_03.gif
  * used with brushed (inrunner or outrunner)motors to convert DC from the LiPO into AC
 
 ### Propellers
-* larger props at higher RPM are more efficient than smaller props at higher RPM
+* larger props at lower RPM are more efficient
