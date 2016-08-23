@@ -32,3 +32,6 @@ graph_03.gif
   
 ### ESCs (Electronic Speed Controller)  
  * used with brushed (inrunner or outrunner)motors to convert DC from the LiPO into AC
+
+### Propellers
+* larger props at higher RPM are more efficient than smaller props at higher RPM
