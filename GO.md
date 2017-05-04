@@ -18,3 +18,6 @@
 
 ## Gobot: 
    * http://gobot.io/
+
+## runes and strings
+Converting a signed or unsigned integer value to a string type yields a string containing the UTF-8 representation of the integer.
