@@ -20,4 +20,10 @@
    * http://gobot.io/
 
 ## runes and strings
-Converting a signed or unsigned integer value to a string type yields a string containing the UTF-8 representation of the integer.
+> Converting a signed or unsigned integer value to a string type yields a string containing the UTF-8 representation of the integer.
+If you just want to convert a single rune to string, use a simple type conversion. rune is alias for int32, and converting integer numbers to string:
+r := rune('a')
+fmt.Println(r, string(r))
+Outputs:
+
+97 a
