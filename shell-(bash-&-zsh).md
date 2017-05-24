@@ -105,3 +105,9 @@ grep -R -l 'to_replace' ./dir_name/ | xargs sed -i 's/to_replace/replacement/g'
  * $! is the PID of the most recent background command.
  * $0 is the name of the shell or shell script.
 
+### Substring removal
+```
+filename="file.ext.txt"
+ext="txt"
+echo ${filename%.$ext} # file.ext
+```
