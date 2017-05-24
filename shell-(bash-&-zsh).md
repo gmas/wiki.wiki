@@ -107,7 +107,15 @@ grep -R -l 'to_replace' ./dir_name/ | xargs sed -i 's/to_replace/replacement/g'
 
 ### Substring removal
 ```
+# from the right
 filename="file.ext.txt"
 ext="txt"
 echo ${filename%.$ext} # file.ext
+```
+```
+#from the left
+filename="/Users/george/Documents/file.ext.txt"
+dir="/Users/george/Documents/"
+
+echo ${filename#$dir*} # file.ext.txt
 ```
