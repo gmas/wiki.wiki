@@ -103,3 +103,12 @@ Host host_b
   ProxyCommand ssh -q -W %h:%p host-a
 ```
 `ssh host_b` will first connect to host-a in the background (through ProxyCommand) and start the SSH session to host-b
+
+### clone SD card
+```
+sudo dd if=/dev/mmcblk0 of=./kodi.img bs=1024 status=progress
+# get partition size (could be smaller than total SD capacity)
+sudo parted -s kodi.img -- unit KiB print
+# count == partition size
+dd if=./kodi.img of=kodi-4gb.img bs=1024 count=3721216 status=progress
+```
