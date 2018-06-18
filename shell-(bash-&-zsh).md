@@ -20,7 +20,7 @@ do
 done
 ```
 
-### loop dirs recursively
+### loop dirs recursively. setting dir as a VAR
 ```bash
  find . -type d | while read dir; do ls $dir;  done
 ```
