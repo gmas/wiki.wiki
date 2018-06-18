@@ -20,6 +20,11 @@ do
 done
 ```
 
+### loop dirs recursively
+```bash
+ find . -type d | while read dir; do ls $dir;  done
+```
+
 ### read results of command into list
 ```shell
 IFS=$'\n'
