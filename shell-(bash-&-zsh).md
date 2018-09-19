@@ -37,6 +37,14 @@ for IMG in "${OLD_IMGS[@]}" ; do
 done
 ```
 
+### loop over array with index
+```shell
+for i in "${!addresses[@]}"
+do
+  addr=${addresses[$i]}
+done
+```
+
 ### xargs with named params
 ```shell
 find . -maxdepth 1 -iname \*.jpg | xargs -I _FILE mv _FILE done/
