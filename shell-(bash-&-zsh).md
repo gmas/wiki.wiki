@@ -132,3 +132,21 @@ dir="/Users/george/Documents/"
 
 echo ${filename#$dir*} # file.ext.txt
 ```
+
+### HEREDOC without variable expansion
+```shell
+# use single quoted 'EOF' to prevent the variable from expanding
+NGINX_PROMETHEUS_CONFIG=$(cat <<-'END'
+server {
+  listen 9090;
+  server_name example.com;
+  location / {
+    auth_basic "Restricted Content";
+    auth_basic_user_file /etc/nginx/prometheus.httpasswd;
+    proxy_pass http://prometheus:9090;
+    proxy_set_header X-Forwarded-For $remote_addr;
+  }
+}
+END
+)
+```
