@@ -50,6 +50,11 @@ done
 find . -maxdepth 1 -iname \*.jpg | xargs -I _FILE mv _FILE done/
 ```
 
+### find with multiple conditions
+```shell
+find . -type f \( -name "*.mp3" -o -name "*.flac" \) 
+```
+
 ### extended globbing
 [Extended globbing on LJ](http://www.linuxjournal.com/content/bash-extended-globbing)
 ```shell
