@@ -155,3 +155,10 @@ server {
 END
 )
 ```
+
+### check if variable is set
+```shell
+if [ -z ${var+x} ]; then echo "var is unset"; else echo "var is set to '$var'"; fi
+```
+
+where `${var+x}` is a parameter expansion which evaluates to nothing if var is unset, and substitutes the string `x` otherwise.
