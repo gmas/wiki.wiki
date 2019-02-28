@@ -162,3 +162,7 @@ if [ -z ${var+x} ]; then echo "var is unset"; else echo "var is set to '$var'"; 
 ```
 
 where `${var+x}` is a parameter expansion which evaluates to nothing if var is unset, and substitutes the string `x` otherwise.
+
+### comparing numbers
+Inside `[ ]` or `[[ ]]` the operators for arithmetic comparison are `-eq, -ne, -lt, -le, -gt and -ge`.  
+Inside `(( ))` the operators for arithmetic comparison are `=, !=, <, <=, >, and >=`. This is not an "Arithmetic expansion" (which start with a $) as $(( )). It is defined as a "Compound Command" in man bash and follows the same rules (internally) of the "Arithmetic expansion" but has no output, only an exit value.
