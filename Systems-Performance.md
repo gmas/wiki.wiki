@@ -9,5 +9,5 @@
 
 # Servers
 ## Service time vs response time
-response time: service time + time spen in queue
+response time: service time + time spent in queue  
 https://youtu.be/lJ8ydIuPFeU?t=1510
