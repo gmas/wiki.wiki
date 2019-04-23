@@ -166,3 +166,17 @@ where `${var+x}` is a parameter expansion which evaluates to nothing if var is u
 ### comparing numbers
 Inside `[ ]` or `[[ ]]` the operators for arithmetic comparison are `-eq, -ne, -lt, -le, -gt and -ge`.  
 Inside `(( ))` the operators for arithmetic comparison are `=, !=, <, <=, >, and >=`. This is not an "Arithmetic expansion" (which start with a $) as $(( )). It is defined as a "Compound Command" in man bash and follows the same rules (internally) of the "Arithmetic expansion" but has no output, only an exit value.
+
+### Substitute ENVs in file
+```shell
+env |
+while IFS='=' read -r name value
+do
+  # Convert to lowercase: FOO -> foo
+  name=$(echo $name | tr '[:upper:]' '[:lower:]')
+  # Replace sed seperator character / -> \/
+  value=$(echo $value | sed 's;/;\\/;g')
+  # Replace occurrences in file.
+  sed --in-place=.bak "s/((${name}))/${value}/g" config.yml
+```
+done
