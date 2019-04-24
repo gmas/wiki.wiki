@@ -169,6 +169,7 @@ Inside `(( ))` the operators for arithmetic comparison are `=, !=, <, <=, >, and
 
 ### Substitute ENVs in file
 ```shell
+# https://github.com/prometheus/prometheus/issues/2357#issuecomment-479656283
 env |
 while IFS='=' read -r name value
 do
