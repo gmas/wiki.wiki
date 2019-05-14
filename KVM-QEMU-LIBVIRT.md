@@ -1,7 +1,8 @@
 ### Prepare disk
 ```
 wget https://cloud-images.ubuntu.com/releases/18.04/release/ubuntu-18.04-server-cloudimg-amd64.img
-qemu-img convert -O qcow2 ubuntu-18.04-server-cloudimg-amd64.img ubuntu-18.04-server-VM-disk.qcow2
+qemu-img convert -O qcow2 ubuntu-18.04-server-cloudimg-amd64.img \
+  ubuntu-18.04-server-VM-disk.qcow2
 qemu-img resize ubuntu-18.04-server-VM-disk.qcow2 20G
 ```
 
@@ -28,5 +29,9 @@ cloud-localds config.img my-user-data
 
 ### Boot new VM
 ```
-virt-install --name ubuntu-test --ram 2048 --vcpus=2 --os-type=linux --os-variant=ubuntu18.04 --disk ubuntu-18.04-server-VM-disk.qcow2,bus=virtio --disk config.img,device=cdrom --graphics none --import
+virt-install --name ubuntu-test --ram 2048 --vcpus=2 \
+  --os-type=linux --os-variant=ubuntu18.04 \
+  --disk ubuntu-18.04-server-VM-disk.qcow2,bus=virtio \
+  --disk config.img,device=cdrom \
+  --graphics none --import
 ```
