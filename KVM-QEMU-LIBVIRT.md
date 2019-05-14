@@ -1,4 +1,20 @@
-### Prepare disk
+### Setup bridge on host
+```
+cat >/etc/netplan/01-netcfg.yaml <<EOF
+network:
+  version: 2
+  ethernets:
+    enp5s0:
+      dhcp4: no
+  bridges:
+    br0:
+      dhcp4: yes
+      interfaces:
+        - enp5s0
+EOF
+```
+
+### Prepare VM disk
 ```
 wget https://cloud-images.ubuntu.com/releases/18.04/release/ubuntu-18.04-server-cloudimg-amd64.img
 qemu-img convert -O qcow2 ubuntu-18.04-server-cloudimg-amd64.img \
