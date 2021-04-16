@@ -12,6 +12,12 @@ gcr.io/prysmaticlabs/prysm/beacon-chain:stable --datadir=/opt/beacon --http-web3
 --accept-terms-of-use --prater --genesis-state=/opt/genesis.ssz --rpc-host "0.0.0.0"
 ```
 
+Import keys
+```
+docker run --rm -it -v /data/prysm/validator:/opt/validator -v /root/eth2deposit-cli-256ea21-linux-amd64/validator_keys:/opt/validator_keys \
+gcr.io/prysmaticlabs/prysm/validator -- accounts import --keys-dir=/opt/validator_keys --prater --wallet-dir /opt/validator --accept-terms-of-use
+```
+
 Start Prysm validator
 ```
 docker run -d --name prysm-validator -v /data/prysm/validator:/opt/validator -v /data/prysm/passwd/password.txt:/opt/password.txt --network ethereum \
