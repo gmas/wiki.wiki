@@ -20,5 +20,15 @@ gcr.io/prysmaticlabs/prysm/validator -- accounts import --keys-dir=/opt/validato
 
 Start Prysm validator
 ```
-docker run --name prysm-validator -d --network ethereum -v /data/prysm/validator:/opt/validator -v /data/prysm/passwd/password.txt:/opt/password.txt -e 8080 gcr.io/prysmaticlabs/prysm/validator --wallet-dir /opt/validator --datadir=/opt/validator --prater --accept-terms-of-use --wallet-password-file=/opt/password.txt --beacon-rpc-provider=prysm-beacon:4000 --monitoring-host "0.0.0.0"
+docker run --name prysm-validator -d --network ethereum -v /data/prysm/validator:/opt/validator -v /data/prysm/passwd/password.txt:/opt/password.txt -e 8081 gcr.io/prysmaticlabs/prysm/validator --wallet-dir /opt/validator --datadir=/opt/validator --prater --accept-terms-of-use --wallet-password-file=/opt/password.txt --beacon-rpc-provider=prysm-beacon:4000 --monitoring-host "0.0.0.0"
+```
+
+Start Prometheus
+```
+docker run -d --name prometheus --network ethereum -e 9090 -v /data/prometheus:/etc/prometheus prom/prometheus
+```
+
+Start Grafana
+```
+docker run -d -p 127.0.0.1:3000:3000 --name grafana --network ethereum grafana/grafana
 ```
