@@ -7,7 +7,9 @@ vhosts="*"
 
 Start Prysm beacon
 ```
-docker run -d --name prysm-beacon -v /data/prysm/beacon:/opt/beacon -v /data/prysm/genesis.ssz:/opt/genesis.ssz -p 13000:13000 -p 12000:12000/udp -e 8080 --network ethereum gcr.io/prysmaticlabs/prysm/beacon-chain:stable --datadir=/opt/beacon --http-web3provider=http://geth:8545 --accept-terms-of-use --prater --genesis-state=/opt/genesis.ssz --rpc-host "0.0.0.0"
+docker run -d --name prysm-beacon -v /data/prysm/beacon:/opt/beacon -v /data/prysm/genesis.ssz:/opt/genesis.ssz \
+-p 13000:13000 -p 12000:12000/udp -e 8080 --network ethereum \
+gcr.io/prysmaticlabs/prysm/beacon-chain:stable --datadir=/opt/beacon --http-web3provider=http://geth:8545 --accept-terms-of-use --prater --genesis-state=/opt/genesis.ssz --rpc-host "0.0.0.0" --monitoring-host "0.0.0.0"^
 ```
 
 Import keys
