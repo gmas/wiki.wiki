@@ -3,7 +3,7 @@
 find . -type f -daystart -mtime -31 -iname \*.flac -printf "%h\n" | uniq | cut -c3- | while read sidr; do rclone copy -vP "./${sidr}/" "spaces:gmas/Musik/${sidr}/" ;done^
 ```
 
-### Read output into array and iterate
+### Read output into array and iterate over it
 ```bash
 process_pids=($(pidof -- "$PROCESS_NAME"))
 ```
